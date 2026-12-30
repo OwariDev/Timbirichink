@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "timbiriche",
+      "name": "Timbiriche / Dots and Boxes",
+      "version": "0.3.7",
+      "description": "Bilingual Dots and Boxes on graph paper: three named modes, random odd-total boards, coin toss, PvP or mini AI, drawn in code.",
+      "devices": [
+        "X4 Pro"
+      ],
+      "category": "games",
+      "package": "https://github.com/OwariDev/Timbirichink/releases/latest/download/timbiriche.xtapp",
+      "icon": "publish/icon-512.png",
+      "screenshots": [
+        "publish/screenshots/en-1-menu.png",
+        "publish/screenshots/en-2-game.png",
+        "publish/screenshots/en-3-coin.png",
+        "publish/screenshots/es-1-menu.png"
+      ],
+      "homepage": "https://github.com/OwariDev/Timbirichink",
+      "license": "MIT"
+    }
+  ]
+}
