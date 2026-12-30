@@ -45,8 +45,3 @@ Pruebas en el emulador [inkemu](https://ermakov-oleg.github.io/inkemu/docs/): `p
 
 MIT
 
-## Binarios pendientes / Pending binaries
-
-El icono (`app/icon.png`, `publish/icon-512.png`), las capturas (`publish/screenshots/`) y el paquete compilado (`dist/timbiriche.xtapp`) todavía no están en este repo: se subirán en una segunda pasada. El código fuente completo está en `app/index.lua` y se puede empaquetar como se indica abajo.
-
-The icon (`app/icon.png`, `publish/icon-512.png`), screenshots (`publish/screenshots/`) and compiled package (`dist/timbiriche.xtapp`) are not in this repo yet: they will be added in a second pass. The full source is in `app/index.lua` and can be packaged as shown below.
